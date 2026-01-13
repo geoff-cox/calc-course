@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<project
+  ptx-version="2"
+  source="source"
+  publication="publication"
+  output-dir="output"
+  site="site"
+  stage="output/stage"
+  xsl="xsl"
+  asy-method="server"
+>
+  <targets>
+    <target
+      name="web"
+      source="ma123-main.ptx"
+      output-dir="ma123-web"
+      format="html" publication="publication-web.ptx" deploy-dir="ma123-interactive"
+    />
+    <target
+      name="pdf"
+      source="ma123-main.ptx"
+      output-filename="ma123-main.pdf"
+      format="pdf" publication="publication-pdf.ptx" output-dir="print" latex-engine="pdflatex" deploy-dir="pdf"
+    />
+  </targets>
+</project>

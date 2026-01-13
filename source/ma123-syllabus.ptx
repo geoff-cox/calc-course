@@ -1,0 +1,18 @@
+<chapter xmlns:xi="http://www.w3.org/2001/XInclude" xml:id="syllabus-ma123">
+	<title>Syllabus</title>
+		
+	<introduction>
+		<p>
+			Carefully review every item of this syllabus. By taking this course, you are agreeing to the polices laid out in this document. Let me know if you have any questions.  
+		</p>
+	</introduction>
+	
+	<xi:include href="./syllabus/ma123-general-info.ptx" />
+	<xi:include href="./syllabus/ma123-grades-coursework.ptx" />
+	<!-- <xi:include href="./syllabus/ma123-resources.ptx" /> -->
+	<!-- <xi:include href="./syllabus/ma123-topics.ptx" /> -->
+	<!-- <xi:include href="./syllabus/ma123-policies.ptx" /> -->
+	<!-- <xi:include href="./syllabus/common/workforgrade.ptx" /> -->
+	<!-- <xi:include href="./syllabus/common/attendance.ptx" /> -->
+	<!-- <xi:include href="./syllabus/common/accessibility.ptx" /> -->
+</chapter>

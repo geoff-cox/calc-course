@@ -1,0 +1,38 @@
+<section label="ma123-grades">
+	<title>Grades &amp; Coursework</title>
+
+	<subsection label="ma123-final-grade">
+		<title>Final Grades</title>
+		<p>
+			Your final grade is determined by a combination of the items in the following <xref ref="grade-table" text="title"/>.
+		</p>
+
+		<table xml:id="grade-table">
+			<title>Final Grade Table</title>
+			<tabular bottom="minor" top="minor" left="minor" right="minor" halign="center">
+				<row><cell><term>Graded Work</term></cell><cell><term>Percent of Grade</term></cell></row>
+				<row><cell>Course Work</cell><cell>14%</cell></row>
+				<row><cell>Test 1</cell><cell>14%</cell></row>
+				<row><cell>Test 2</cell><cell>14%</cell></row>
+				<row><cell>Test 3</cell><cell>14%</cell></row>
+				<row><cell>Test 4</cell><cell>14%</cell></row>
+				<row><cell>Final Exam</cell><cell>30%</cell></row>
+			</tabular>
+		</table>
+
+	</subsection>
+
+	<subsection label="ma123-homework">
+		<title>Homework</title>
+			<p>
+				Each topic also includes a set of online exercises that must be completed in WeBWorK. Most problems require step-by-step work, so you should complete them on paper before entering final answers online. Problems may allow multiple attempts; if you struggle, use it as a chance to learn and ask for help before using all of your attempts.
+			</p>
+	</subsection>
+
+	<subsection label="ma123-final">
+		<title>Final Exam</title>
+		<p>
+			You will take a final exam that is points-based and covers all topics from the course.
+		</p>
+	</subsection>
+</section>

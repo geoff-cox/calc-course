@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<pretext xml:lang="en-US" xmlns:xi="http://www.w3.org/2001/XInclude">
+
+	<xi:include href="./aa-docinfo.ptx" />
+
+	<book xml:id="ma123-homepage">
+		<title>MA 123</title>
+		<subtitle>Calculus 1 - Spring 2026</subtitle>
+
+		<xi:include href="./aa-frontmatter.ptx" />
+
+		<xi:include href="./ma123-syllabus.ptx"/>
+		<xi:include href="./ma123-hw.ptx"/>
+		<xi:include href="./ma123-resources.ptx"/>
+	
+	</book>
+</pretext>

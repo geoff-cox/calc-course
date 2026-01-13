@@ -1,0 +1,17 @@
+<frontmatter label="frontmatter">
+  <bibinfo>
+    <author>
+      <personname>Geoffrey W. Cox, PhD.</personname>
+      <department>Applied Mathematics</department>
+      <institution>Virginia Military Institute</institution>
+    </author>
+    <date>
+      Last Updated: <today />
+    </date>
+  </bibinfo>
+    
+  <titlepage>
+    <titlepage-items/>
+  </titlepage>
+
+</frontmatter>

@@ -1,0 +1,21 @@
+<section xmlns:xi="http://www.w3.org/2001/XInclude" label="ma123-general-info">
+	<title>General</title>
+
+	<xi:include href="./common/instructor-info.ptx" />
+
+	<subsection label="ma123-course-info">
+		<title>Course Information</title>
+		<p>
+			<dl>
+				<li><title>Course Description</title>
+					<p>
+						Single-variable differential calculus. Limits, derivatives, applications of derivatives, and basic integration formulas.
+					</p>
+				</li>
+				<li><title>Meetings</title><p>Room: MH 413 on MWF 1000 - 1050</p></li>
+				<li><title>Prerequisite</title><p>Pass the placement test with grade of 70% or higher or a Pass grade in MA 114</p></li>
+				<li><title>Department Head</title><p>COL Troy Siemers</p></li>
+			</dl>
+		</p>
+	</subsection>
+</section>
